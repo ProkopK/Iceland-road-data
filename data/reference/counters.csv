@@ -1,0 +1,249 @@
+counter_id,direction_id,name,direction,lat,lon
+1,0,Hellisheiði,Til vesturs,64.01861925,-21.34224805
+1,1,Hellisheiði,Til austurs,64.01854681,-21.34221529
+3,0,Holtavörðuheiði,Samanlögð umferð óháð stefnu,64.99053954,-21.05788046
+4,0,Öxnadalsheiði,Samanlögð umferð óháð stefnu,65.46797986,-18.69869512
+5,0,Steingrímsfjarðarheiði,Samanlögð umferð óháð stefnu,65.75095175,-22.12999796
+6,0,Mýrdalssandur,Samanlögð umferð óháð stefnu,63.46387968,-18.60990467
+7,0,Fjarðarheiði,Samanlögð umferð óháð stefnu,65.26641424,-14.25828529
+10,0,Siglufjarðarvegur,Samanlögð umferð óháð stefnu,66.12885164,-19.07093012
+12,0,Hafnarfjall,Til norðurs,64.47561443,-21.96067199
+12,1,Hafnarfjall,Til suðurs,64.47562448,-21.96075217
+13,0,Hálfdán,Samanlögð umferð óháð stefnu,65.64457131,-23.71116952
+14,0,Reykjanesbraut,Til vesturs,64.00224631,-22.22962824
+14,1,Reykjanesbraut,Til austurs,64.00208039,-22.22945748
+17,0,Sandskeið,Til vesturs,64.06208754,-21.55933307
+17,1,Sandskeið,Til austurs,64.0619479,-21.55946159
+18,0,Gjábakki,Til Þingvalla,64.24825179,-21.0236905
+18,1,Gjábakki,Frá Þingvöllum,64.24826331,-21.02376562
+19,0,Víkurskarð,Samanlögð umferð óháð stefnu,65.8136922,-17.99148183
+20,0,Fremri-Háls,Samanlögð umferð óháð stefnu,66.25306251,-15.81463642
+21,0,Sandfell í Öræfum,Samanlögð umferð óháð stefnu,63.93878335,-16.79535
+22,0,Fróðárheiði,Samanlögð umferð óháð stefnu,64.84766143,-23.48163201
+24,0,Vatnsskarð,Samanlögð umferð óháð stefnu,65.50910488,-19.69513326
+25,0,Hólasandur,Samanlögð umferð óháð stefnu,65.73699944,-17.10662475
+26,0,Fagridalur,Samanlögð umferð óháð stefnu,65.12656669,-14.33439999
+27,0,Kleifaheiði,Samanlögð umferð óháð stefnu,65.51688053,-23.72166168
+29,0,Steinar undir Eyjafjöllum,Samanlögð umferð óháð stefnu,63.5427254,-19.69057423
+30,0,Breiðdalsheiði,Samanlögð umferð óháð stefnu,64.90714036,-14.60332303
+31,0,Þrengsli,Til suðurs,63.98765187,-21.46268242
+31,1,Þrengsli,Til norðurs,63.98765706,-21.46258885
+32,0,Ögur,Samanlögð umferð óháð stefnu,66.04186347,-22.68600686
+33,0,Sandvíkurheiði,Samanlögð umferð óháð stefnu,65.89145092,-14.82592555
+35,0,Skálholt,Samanlögð umferð óháð stefnu,64.1319728,-20.53118999
+36,0,Kjalarnes,Frá Reykjavík,64.21048539,-21.76707115
+36,1,Kjalarnes,Til Reykjavíkur,64.21034102,-21.76743794
+37,0,Brattabrekka,Samanlögð umferð óháð stefnu,64.86871935,-21.51750174
+38,0,Blönduós,Samanlögð umferð óháð stefnu,65.66664397,-20.23833127
+39,0,Ennisháls,Samanlögð umferð óháð stefnu,65.57262615,-21.3288463
+40,0,Mývatnsöræfi,Samanlögð umferð óháð stefnu,65.65791802,-16.50051699
+42,0,Við Lómagnúp,Samanlögð umferð óháð stefnu,63.95780002,-17.55006666
+44,0,Hraunsmúli í Staðarsveit,Samanlögð umferð óháð stefnu,64.82188712,-23.19036296
+45,0,Mývatnsheiði,Samanlögð umferð óháð stefnu,65.61434085,-17.2162942
+48,0,Klettsháls,Samanlögð umferð óháð stefnu,65.65630921,-22.60976012
+49,0,Vatnsskarð eystra,Samanlögð umferð óháð stefnu,65.5619638,-13.99084315
+50,0,Hvalnes,Samanlögð umferð óháð stefnu,64.40738836,-14.53870206
+51,0,Laxárdalsheiði,Samanlögð umferð óháð stefnu,65.20696476,-21.32715318
+52,0,Möðrudalsöræfi,Samanlögð umferð óháð stefnu,65.45731707,-15.58548315
+53,0,Hvammur undir Eyjafjöllum,Samanlögð umferð óháð stefnu,63.5781637,-19.9019389
+54,0,Gullfoss,Samanlögð umferð óháð stefnu,64.30808463,-20.21157434
+55,0,Vatnaleið,Samanlögð umferð óháð stefnu,64.90574538,-22.8579499
+56,0,Svínadalur í Dalasýslu,Samanlögð umferð óháð stefnu,65.30566039,-21.74051544
+57,0,Kvísker,Samanlögð umferð óháð stefnu,63.95961669,-16.42395
+58,0,Þverárfjall,Samanlögð umferð óháð stefnu,65.78029046,-20.01900818
+59,0,Tjörnes,Samanlögð umferð óháð stefnu,66.14887317,-16.97503341
+60,0,Þjórsá,Til norðvesturs,63.93097648,-20.66622071
+60,1,Þjórsá,Til suðausturs,63.93096853,-20.66628753
+61,0,Kolgrafafjörður,Samanlögð umferð óháð stefnu,64.96638384,-23.12615301
+62,0,Öxi,Samanlögð umferð óháð stefnu,64.82578955,-14.65696127
+63,0,Ingólfsfjall,Til vesturs,63.95583297,-21.04932162
+63,1,Ingólfsfjall,Til austurs,63.95577299,-21.04937435
+64,0,Gauksmýri,Samanlögð umferð óháð stefnu,65.34427866,-20.80397048
+66,0,Biskupsháls,Samanlögð umferð óháð stefnu,65.55875677,-16.01033557
+70,0,Hámundarstaðaháls,Samanlögð umferð óháð stefnu,65.95150495,-18.45938902
+71,0,Streiti,Samanlögð umferð óháð stefnu,64.71996668,-14.03611667
+72,0,Akrafjall,Til vesturs,64.31004236,-21.96586004
+72,1,Akrafjall,Til austurs,64.31001313,-21.96584032
+73,0,Króksfjörður,Samanlögð umferð óháð stefnu,65.52760321,-22.02353494
+74,0,Við Markarfljót,Umferð á hringvegi,63.62161954,-20.02803421
+74,9,Við Markarfljót,Vegur til Landeyjahafnar,63.62164246,-20.02880166
+76,0,Gemlufallsheiði,Samanlögð umferð óháð stefnu,65.94055381,-23.43513698
+77,0,Hafursfell,Samanlögð umferð óháð stefnu,64.83072503,-22.53312023
+78,0,Miklidalur,Samanlögð umferð óháð stefnu,65.58086718,-23.85560201
+79,0,Norðan Reynisfjalls,Samanlögð umferð óháð stefnu,63.45207754,-19.03771312
+80,0,Þröskuldar,Samanlögð umferð óháð stefnu,65.55240491,-21.83224428
+81,0,Búlandshöfði,Samanlögð umferð óháð stefnu,64.93660509,-23.50361396
+82,0,Lyngdalsheiði,Til vesturs,64.20186491,-20.80621646
+82,1,Lyngdalsheiði,Til austurs,64.20183627,-20.80621046
+83,0,Hamarsfjörður,Samanlögð umferð óháð stefnu,64.65598887,-14.45279601
+84,0,Hófaskarð,Samanlögð umferð óháð stefnu,66.29815057,-15.8938527
+85,0,Stórholt,Samanlögð umferð óháð stefnu,64.98609205,-22.80839194
+86,0,Kolás,Samanlögð umferð óháð stefnu,64.69561732,-21.63608607
+87,0,Jökuldalur,Samanlögð umferð óháð stefnu,65.30203012,-15.22373896
+88,0,Hauksstaðir í Vesturárdal,Samanlögð umferð óháð stefnu,65.65740972,-15.16536328
+89,0,Kambaskriður,Samanlögð umferð óháð stefnu,64.79826602,-13.89016612
+90,0,Ólafsfjarðarmúli,Samanlögð umferð óháð stefnu,66.04235422,-18.52114972
+91,0,Héðinsfjörður,Samanlögð umferð óháð stefnu,66.10225715,-18.81285355
+93,0,Bræðratunguvegur,Samanlögð umferð óháð stefnu,64.15759353,-20.36720053
+94,0,Blikdalsá,Til norðurs,64.26646947,-21.83383824
+94,1,Blikdalsá,Til suðurs,64.26646798,-21.83391451
+95,0,Mosfellsheiði,Umferð á Þingvallavegi,64.21457581,-21.34426728
+95,9,Mosfellsheiði,Kjósarskarðsvegur,64.21526982,-21.34479281
+98,0,Vopnafjarðarheiði,Samanlögð umferð óháð stefnu,65.59472932,-15.31638041
+99,0,Fljótsheiði,Samanlögð umferð óháð stefnu,65.69710053,-17.50365364
+100,0,Selvogur,Samanlögð umferð óháð stefnu,63.84560002,-21.69585
+101,0,Festarfjall,Til austurs,63.85871502,-22.34469812
+101,1,Festarfjall,Til vesturs,63.85875179,-22.34473918
+105,0,Eldhraun,Samanlögð umferð óháð stefnu,63.73394617,-18.19789222
+106,0,Gígjukvísl,Samanlögð umferð óháð stefnu,63.93642228,-17.35006373
+108,0,Miðsitja,Samanlögð umferð óháð stefnu,65.4900807,-19.2867595
+116,0,Borgarhöfn,Samanlögð umferð óháð stefnu,64.18452376,-15.8155486
+119,0,Tíðaskarð,Samanlögð umferð óháð stefnu,64.28709379,-21.81214005
+120,0,Saurbæjarás,Samanlögð umferð óháð stefnu,66.13119884,-18.90297796
+123,0,Dettifoss,Til norðurs,65.81467837,-16.44169945
+123,1,Dettifoss,Til suðurs,65.81466903,-16.44179845
+126,0,Núpahraun,Til suðvesturs,63.93334262,-17.7049584
+126,1,Núpahraun,Til norðausturs,63.93333578,-17.70489551
+127,0,Refasveit,Til austurs,65.71941429,-20.22796318
+127,1,Refasveit,Til vesturs,65.71943989,-20.2280145
+130,0,Sveifluháls,Til suðurs,63.96642494,-21.94569989
+130,1,Sveifluháls,Til norðurs,63.96643592,-21.94564589
+135,0,Hrafnanes,Umferð í aðra áttina,65.49201021,-23.31701805
+196,0,Kolka,Samanlögð umferð óháð stefnu,65.229941,-19.71528147
+906,0,Mosfellsbær,Til suðurs,64.16767068,-21.68634406
+906,1,Mosfellsbær,Til norðurs,64.16756714,-21.68631134
+910,0,Biskupstungnabraut,Samanlögð umferð óháð stefnu,63.96106651,-21.0050332
+912,0,Gufuá,Til suðurs,64.61768182,-21.79180845
+912,1,Gufuá,Til norðurs,64.61766204,-21.79175522
+914,0,Borg á Mýrum,Til suðurs,64.55995445,-21.91234573
+914,1,Borg á Mýrum,Til norðurs,64.55998581,-21.91234909
+915,0,Vegamót Hringv./vegar 85 til Húsavíkur,Umferð á Hringvegi,65.703529,-17.62029258
+915,1,Vegamót Hringv./vegar 85 til Húsavíkur,Vegur 85 til Húsavíkur,65.70409943,-17.62148658
+916,0,Vestan Hvolsvallar,Samanlögð umferð óháð stefnu,63.76158335,-20.2535
+917,0,Seleyri við Borgarnes,Til Borgarness,64.53606699,-21.89875528
+917,1,Seleyri við Borgarnes,Frá Borgarnesi,64.53603785,-21.89881123
+918,0,Vestan gatnamóta við Vatnaleið,Samanlögð umferð óháð stefnu,64.96571669,-22.89501666
+919,0,Strandavegur,Samanlögð umferð óháð stefnu,65.76639328,-21.78120091
+920,0,Brjánslækur,Samanlögð umferð óháð stefnu,65.53075002,-23.19836666
+922,0,Við Patreksfjörð,Samanlögð umferð óháð stefnu,65.58580002,-23.9688
+923,0,Rauðavatn,Til norðurs,64.10843364,-21.77943232
+923,1,Rauðavatn,Til suðurs,64.10842052,-21.77952142
+925,0,Laxalón,Til SV,64.12751521,-21.77609382
+925,1,Laxalón,Til NA,64.12738215,-21.7757977
+926,0,"Sunnan Súgandafjv. í jarðgöngum, Breiðadalsleggur",Samanlögð umferð óháð stefnu,66.04485584,-23.30292077
+927,0,"Norðan Súgandafjv. í jarðgöngum, Tungudalsleggur",Samanlögð umferð óháð stefnu,66.05485358,-23.27238467
+928,0,"Vestan Vestfjarðav. í jarðgöngum, Botnsdalsleggur",Samanlögð umferð óháð stefnu,66.0609029,-23.29139759
+929,0,Desjarárstífla,Samanlögð umferð óháð stefnu,64.92478223,-15.75968931
+930,0,Fáskrúðsfjarðargöng,Samanlögð umferð óháð stefnu,64.96786661,-14.17916423
+931,0,NA kirkjugarðs í Hafnarfirði,Til Keflavíkur,64.06265952,-21.93869454
+931,1,NA kirkjugarðs í Hafnarfirði,Til Reykjavíkur,64.06264331,-21.93843242
+932,0,Glerárgata,Til norðurs,65.68257268,-18.08792788
+932,1,Glerárgata,Til suðurs,65.68252986,-18.08826878
+934,0,Rósaselstorg,Til flugvallar,64.0024806,-22.60160254
+934,1,Rósaselstorg,Frá flugvelli,64.00244368,-22.60167758
+935,0,Grindavíkurvegur,Til Grindavíkur,63.95287604,-22.42347286
+935,1,Grindavíkurvegur,Frá Grindavík,63.95285861,-22.42337469
+936,0,Við Hafrafell,Samanlögð umferð óháð stefnu,66.0529551,-23.15505271
+937,0,Milli Ísafjarðar og Hnífsdals,Samanlögð umferð óháð stefnu,66.09441619,-23.11292959
+938,0,Í Álftafirði við Hattareyri,Samanlögð umferð óháð stefnu,65.98203335,-23.02376667
+939,0,Við Ketilseyri í Dýrafirði,Samanlögð umferð óháð stefnu,65.85288723,-23.34700936
+940,0,Rétt norðan Dýrafjarðarganga,Til norðurs,65.83479191,-23.2328942
+940,1,Rétt norðan Dýrafjarðarganga,Til suðurs,65.83476822,-23.23293857
+941,0,Súðavíkurhlíð,Samanlögð umferð óháð stefnu,66.06425212,-22.98707586
+942,0,Ölfusá,Til norðurs,63.9404918,-21.00494035
+942,1,Ölfusá,Til suðurs,63.94049501,-21.00503239
+944,0,Nesvegur við golfvöll,Til Grindavíkur,63.83106319,-22.50880057
+944,1,Nesvegur við golfvöll,Frá Grindavík,63.83109608,-22.50881488
+947,0,Dettifossvegur N vegamóta,Til norðurs,65.81553254,-16.4424006
+947,1,Dettifossvegur N vegamóta,Til suðurs,65.81551846,-16.44247499
+948,0,Dettifossvegur A vegamóta,Til austurs,65.81522098,-16.44096633
+948,1,Dettifossvegur A vegamóta,Til vesturs,65.81525252,-16.44099952
+949,0,Miðdegishæð,Til norðvesturs,65.87818026,-16.5484591
+949,1,Miðdegishæð,Til suðausturs,65.87814049,-16.54857481
+950,0,Refasveit A vegamóta,Til austurs,65.72020957,-20.22418964
+950,1,Refasveit A vegamóta,Til vesturs,65.72023705,-20.22423016
+951,0,Refasveit N vegamóta,Til norðurs,65.72068641,-20.22659594
+951,1,Refasveit N vegamóta,Til suðurs,65.72068315,-20.2266677
+954,0,Flókalundur,Umferð í aðra áttina,65.57749945,-23.16014278
+955,0,Patreksfjörður kirkjugarður,Umferð í aðra áttina,65.58993839,-23.9695637
+956,0,Norðan gatnamóta við Lónsbakka,Umferð í aðra áttina,65.70305574,-18.15198045
+956,1,Norðan gatnamóta við Lónsbakka,Umferð í aðra áttina,65.70308226,-18.15190992
+957,0,Sunnan gatnamóta við Lónsbakka,Umferð í aðra áttina,65.70215331,-18.14984999
+957,1,Sunnan gatnamóta við Lónsbakka,Umferð í aðra áttina,65.70218345,-18.14978586
+958,0,Lónsvegur,Umferð í aðra áttina,65.70225367,-18.15194126
+958,1,Lónsvegur,Umferð í aðra áttina,65.70223541,-18.15188306
+2172,0,Hella,Samanlögð umferð óháð stefnu,63.82545672,-20.36571055
+5001,0,Korpa,Til suðurs,64.14867615,-21.74525358
+5001,1,Korpa,Til norðurs,64.14857149,-21.74490179
+5002,0,Geitháls,Til vesturs,64.09324674,-21.71948371
+5002,1,Geitháls,Til austurs,64.09320438,-21.71949338
+5004,0,Reykjanesbraut á Strandarheiði,Til austurs,64.00213544,-22.22920606
+5004,1,Reykjanesbraut á Strandarheiði,Til vesturs,64.00230009,-22.22939304
+5009,0,Hafnarmelar,Til suðurs,64.48013193,-21.95650835
+5009,1,Hafnarmelar,Til norðurs,64.4801171,-21.95644285
+5010,0,Eyrarbakkavegur,Til norðurs,63.88383996,-21.08480995
+5010,1,Eyrarbakkavegur,Til suðurs,63.88385002,-21.08488333
+5011,0,Snæfellsnesv. við Eiðhús,Til austurs,64.84909069,-22.69325739
+5011,1,Snæfellsnesv. við Eiðhús,Til vesturs,64.8491326,-22.693245
+5012,0,Hvassafell í Norðurárdal,Til suðurs,64.79451,-21.4871609
+5012,1,Hvassafell í Norðurárdal,Til norðurs,64.79447218,-21.48707887
+5013,0,Langidalur,Til vesturs,65.55508972,-19.94489598
+5013,1,Langidalur,Til austurs,65.5550668,-19.9449553
+5014,0,Gljúfurá í Húnav.s.,Til vesturs,65.48118145,-20.45006992
+5014,1,Gljúfurá í Húnav.s.,Til austurs,65.48115493,-20.45005134
+5015,0,Hrútafjörður,Til suðurs,65.17118015,-21.05743848
+5015,1,Hrútafjörður,Til norðurs,65.17118172,-21.05732337
+5017,0,Öxnadalur,Til norðurs,65.59919401,-18.512932
+5017,1,Öxnadalur,Til norðurs,65.59920147,-18.51302294
+5018,0,Kræklingahlíð,Til norðurs,65.72910002,-18.18519999
+5018,1,Kræklingahlíð,Til suðurs,65.72908872,-18.18528598
+5019,0,Vesturl.v. ofan Ártúnsbr.,Til austurs,64.12426711,-21.7979045
+5019,1,Vesturl.v. ofan Ártúnsbr.,Til vesturs,64.12445253,-21.7979274
+5020,0,"Reykjanbr., bensínst. v/Dalveg",Til norðurs,64.10476784,-21.86642673
+5020,1,"Reykjanbr., bensínst. v/Dalveg",Til suðurs,64.10494828,-21.86656455
+5021,0,Hafnarfj.v. S Kópav.lækjar,Til norðurs,64.10250088,-21.90578219
+5021,1,Hafnarfj.v. S Kópav.lækjar,Til suðurs,64.10260699,-21.90608697
+5022,0,Eldhraun,Til vesturs,63.73392236,-18.19801772
+5022,1,Eldhraun,Til austurs,63.73390225,-18.19798829
+5024,0,Fagridalur,Til norðurs,65.12101891,-14.33272454
+5024,1,Fagridalur,Til suðurs,65.1210196,-14.3327812
+5025,0,Gíslastaðagerði,Til suðurs,65.16732916,-14.51606626
+5025,1,Gíslastaðagerði,Til norðurs,65.16733186,-14.51597598
+5026,0,Melar,Til SV í átt að Skriðuklaustri,65.0649816,-14.90000549
+5026,1,Melar,Til NA í átt frá Skriðuklaustri,65.06496095,-14.89994052
+5027,0,Þingborg austan Selfoss,Til vesturs,63.943234,-20.87005639
+5027,1,Þingborg austan Selfoss,Til austurs,63.94319695,-20.87004986
+5028,0,Ólafsfjarðarvegur við Spónsgerði,Til norðurs (til Ólafsfjarðar),65.78165892,-18.23488937
+5028,1,Ólafsfjarðarvegur við Spónsgerði,Til suðurs (frá Ólafsfirði),65.78166479,-18.23498747
+5029,0,Lón í Lónsöræfum,Til vesturs,64.4105053,-14.90417835
+5029,1,Lón í Lónsöræfum,Til austurs,64.41048732,-14.90412015
+5030,0,Skeiðavegur,Til NA frá hringvegi,63.9624796,-20.64392763
+5030,1,Skeiðavegur,Til SV að hringvegi,63.96252081,-20.64393654
+5031,0,Brattabrekka,Til norðurs,64.80284679,-21.47134709
+5031,1,Brattabrekka,Til suðurs,64.80288138,-21.47132352
+5032,0,Valdasteinsstaðir í Hrútafirði,Til norðurs,65.17399937,-21.09594403
+5032,1,Valdasteinsstaðir í Hrútafirði,Til suðurs,65.17400002,-21.096
+5033,0,Sauðárkróksbraut,Til norðurs,65.68165533,-19.60516754
+5033,1,Sauðárkróksbraut,Til suðurs,65.68165436,-19.60523487
+5034,0,Húsavíkurvegur,Til norðurs,66.01060002,-17.36223334
+5034,1,Húsavíkurvegur,Til suðurs,66.01060697,-17.36230755
+5035,0,Tjörnes,Til norðus,66.17277341,-17.1940891
+5035,1,Tjörnes,Til suðurs,66.17281309,-17.19413326
+5036,0,Háreksstaðaleið,Til norðurs,65.37555442,-15.42372415
+5036,1,Háreksstaðaleið,Til suðurs,65.37555151,-15.42384376
+5037,0,Rauðamýri,Til vesturs,65.89014103,-22.31052318
+5037,1,Rauðamýri,Til austurs,65.89012641,-22.3105399
+5039,0,Bolungarvíkurgöng,Til austurs,66.11824673,-23.12272935
+5039,1,Bolungarvíkurgöng,Til vesturs,66.11827961,-23.12264153
+5041,0,Héðinsfj./Ólafsfj.,Til suðurs,66.08627123,-18.73937298
+5041,1,Héðinsfj./Ólafsfj.,Til norðurs,66.08630522,-18.73931961
+5042,0,Sæbraut,Til vesturs,64.14712204,-21.90438108
+5042,1,Sæbraut,Til austurs,64.14694576,-21.90435018
+5043,0,Ártúnsbrekka,Til austurs,64.12417834,-21.84172351
+5043,1,Ártúnsbrekka,Til vesturs,64.12436463,-21.84165638
+5045,0,Múlagöng Dalvíkurmegin,Frá Dalvík,66.07252452,-18.53651601
+5045,1,Múlagöng Dalvíkurmegin,Til Dalvíkur,66.07279347,-18.53679164
+5046,0,Múlagöng Ólafsfjarðarmegin,Til Ólafsfjarðar,66.08375462,-18.60744374
+5046,1,Múlagöng Ólafsfjarðarmegin,Frá Ólafsfirði,66.08358013,-18.60794354
+5047,0,Vaðlaheiðargöng,Til Fnjóskadals,65.72884801,-17.91777002
+5047,1,Vaðlaheiðargöng,Til Akureyrar,65.72885744,-17.91783502

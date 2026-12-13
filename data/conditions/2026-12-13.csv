@@ -750,3 +750,5 @@ polled_at,segment_id,segment_name,registered_at,surface,extra,weight_limit
 2026-12-13T20:55:25,910050037,Kísilvegur: Hólasandur,2026-12-13T20:46:35,SNJOTHEKJA,,
 2026-12-13T20:55:25,910030037,Hringvegur: Mývatnssveit,2026-12-13T20:47:01,HALKA,,
 2026-12-13T20:55:25,910120037,Norðausturvegur: Flugvöllur - Húsavík,2026-12-13T20:46:42,HALKA,,
+2026-12-13T22:24:29,903230037,Krýsuvíkurvegur: Vigdísarvallavegur - Seltún,2026-12-13T21:30:59,FLUGHALT,OVEDUR,
+2026-12-13T22:24:29,903050037,Þingvallavegur: Mosfellsheiði,2026-12-13T21:29:55,HALKA,,

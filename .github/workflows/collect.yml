@@ -3,7 +3,7 @@ name: collect
 on:
   schedule:
     # Off the full hour, when GitHub is busiest. Runs can still be late or skipped.
-    - cron: "7,22,37,52 * * * *"
+    - cron: "8,23,38,53 * * * *"
   workflow_dispatch:
 
 permissions:

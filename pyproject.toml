@@ -1,0 +1,9 @@
+[project]
+name = "iceland-road-data"
+version = "0.1.0"
+description = "Collects Icelandic road conditions, traffic counts and road weather"
+requires-python = ">=3.12"
+dependencies = ["duckdb"]
+
+[dependency-groups]
+dev = ["pytest"]

@@ -1,0 +1,32 @@
+name: collect
+
+on:
+  schedule:
+    # Off the full hour, when GitHub is busiest. Runs can still be late or skipped.
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: collect
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv run --locked --no-dev collect.py
+      - name: Commit data
+        # Also after a failure: the feeds that worked are worth keeping.
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "data: $(date -u +'%Y-%m-%d %H:%M')"
+          git pull -q --rebase
+          git push -q

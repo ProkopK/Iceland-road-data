@@ -942,3 +942,8 @@ polled_at,segment_id,segment_name,registered_at,surface,extra,weight_limit
 2026-12-17T20:03:19,908160037,Ólafsfjarðarvegur: Lágheiði,2026-12-17T18:31:19,EKKI_I_THJONUSTU,,
 2026-12-17T20:03:19,770040037,Víðigerði - Gljúfurá,2026-12-17T19:41:15,HALKA,ELJAGANGUR,
 2026-12-17T20:03:19,665020037,Súgandafjarðarvegur: göng - Botnsvegur,2026-12-17T17:52:42,HALKA,,
+2026-12-17T23:34:28,902280037,Laugarvatnsvegur: Svínavatn - Laugarvatn,2026-12-17T20:38:32,HALKUBLETTIR,,
+2026-12-17T23:34:28,902160037,Biskupstungnabraut: Hringvegur - Laugarvatnsvegur,2026-12-17T20:38:43,HALKUBLETTIR,,
+2026-12-17T23:34:28,904060037,Holtavörðuheiði,2026-12-17T20:36:34,HALKA,SKAFRENNINGUR,
+2026-12-17T23:34:28,902210037,Þingvallavegur: Írafoss - Lyngdalsheiðarvegur,2026-12-17T20:38:43,HALKUBLETTIR,,
+2026-12-17T23:34:28,902200037,Þingvallavegur: Biskupstungnabraut - Írafoss,2026-12-17T20:38:43,HALKUBLETTIR,,
